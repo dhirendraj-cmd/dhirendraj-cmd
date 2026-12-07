@@ -1,9 +1,12 @@
 ## Hi there 👋
 
-I am always looking for a Mission to join and grow.
-Passionate About Coding. My expertise is in backend. Have worked as a Full stack Dev from Desktop applications to web apps. Also hold the experience of working on Raspberry pi.
-Good problem-solving skills and ability to perform well in a team. I am a passionate learner. 
-Have delivered many successful projects, I am looking forward to work/collaborate on newer technologies, designing system architecture and taking challenging problems.
+I am an engineer driven by curiosity, problem-solving, and the desire to understand how things work under the hood. My experience spans backend and full-stack development, desktop applications, web applications, and working with hardware platforms like Raspberry Pi.
+
+My primary focus is backend engineering, with a growing interest in systems programming, computer architecture, and low-level software development. I enjoy exploring different layers of the software stack, from building backend services and concurrent systems in Go to understanding memory management, data structures, and system-level concepts through C and C++.
+
+I believe in learning by building. I enjoy taking ideas from theory to implementation, experimenting with new technologies, and solving problems that push me beyond my comfort zone.
+
+Always looking to explore challenging engineering problems, collaborate with curious minds, and contribute to building reliable, efficient, and thoughtfully designed systems.
 
 
 [![Dhirendra's GitHub stats](https://github-readme-stats.vercel.app/api?username=dhirendraj-cmd&hide=contribs&theme=nightowl&show_icons=true)](https://github.com/dhirendraj-cmd/github-readme-stats)
